@@ -1,4 +1,4 @@
 kind: wasmer.io/App.v0
 name: jawharakids-site
-owner: votre-compte-wasmer
+owner: asma17
 package: wasmer/static-web-server
