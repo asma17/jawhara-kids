@@ -3,12 +3,23 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typeof window.renderLayout === 'function') {
     window.renderLayout();
   }
+
   // 1. Menu mobile
   const mobileToggle = document.querySelector('.mobile-toggle');
   const navMenu = document.querySelector('.nav-menu');
   if (mobileToggle && navMenu) {
+    mobileToggle.setAttribute('aria-expanded', 'false');
+
     mobileToggle.addEventListener('click', () => {
-      navMenu.classList.toggle('open');
+      const isOpen = navMenu.classList.toggle('open');
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    navMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('open');
+        mobileToggle.setAttribute('aria-expanded', 'false');
+      });
     });
   }
 
@@ -83,10 +94,15 @@ function initCarousel(container, images) {
     </div>
   `;
 
+  const viewport = container.querySelector('.carousel-viewport');
   const track = container.querySelector('.carousel-track');
   const dots = container.querySelectorAll('.carousel-dot');
   const prevBtn = container.querySelector('.prev');
   const nextBtn = container.querySelector('.next');
+
+  let touchStartX = 0;
+  let touchStartY = 0;
+  const swipeThreshold = 45;
 
   function update(index) {
     current = (index + images.length) % images.length;
@@ -99,4 +115,36 @@ function initCarousel(container, images) {
   prevBtn.addEventListener('click', () => update(current - 1));
   nextBtn.addEventListener('click', () => update(current + 1));
   dots.forEach((dot, i) => dot.addEventListener('click', () => update(i)));
+
+  if (viewport) {
+    viewport.addEventListener(
+      'touchstart',
+      (e) => {
+        if (!e.touches || e.touches.length === 0) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+
+    viewport.addEventListener(
+      'touchend',
+      (e) => {
+        if (!e.changedTouches || e.changedTouches.length === 0) return;
+        const touchEndX = e.changedTouches[0].clientX;
+        const touchEndY = e.changedTouches[0].clientY;
+        const deltaX = touchEndX - touchStartX;
+        const deltaY = touchEndY - touchStartY;
+
+        if (Math.abs(deltaX) > swipeThreshold && Math.abs(deltaX) > Math.abs(deltaY)) {
+          if (deltaX < 0) {
+            update(current + 1);
+          } else {
+            update(current - 1);
+          }
+        }
+      },
+      { passive: true }
+    );
+  }
 }

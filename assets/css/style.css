@@ -987,3 +987,196 @@ display: flex;
     height: 320px;
   }
 }
+
+
+
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Tablette (<= 980px) */
+@media (max-width: 980px) {
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .header-inner {
+    position: relative;
+    min-height: 70px;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    background: var(--surface);
+    padding: 14px 20px 18px;
+    border-bottom: 2px solid var(--border);
+    box-shadow: var(--shadow);
+    z-index: 999;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 11px 16px;
+    border-radius: var(--radius-sm);
+    white-space: normal;
+  }
+
+  .hero {
+    padding: 44px 0;
+  }
+
+  .hero-grid,
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-card img {
+    height: 300px;
+  }
+
+  .reg-side-by-side {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .map-frame {
+    height: 320px;
+  }
+}
+
+/* Tablette intermédiaire (601px à 980px) : grilles 2 colonnes quand pertinent */
+@media (min-width: 601px) and (max-width: 980px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-highlights {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile (<= 600px) */
+@media (max-width: 600px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .brand-logo {
+    width: 44px;
+    height: 44px;
+  }
+
+  .brand-name {
+    font-size: 1.15rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.72rem;
+  }
+
+  .lang-btn {
+    padding: 5px 8px;
+    font-size: 0.78rem;
+  }
+
+  .mobile-toggle {
+    width: 38px;
+    height: 38px;
+    font-size: 1.25rem;
+  }
+
+  .section {
+    padding: 28px 0;
+  }
+
+  .section-header {
+    margin-bottom: 24px;
+  }
+
+  .hero {
+    padding: 32px 0;
+  }
+
+  .hero-card {
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .hero-card img {
+    height: 220px;
+    border-radius: 14px;
+  }
+
+  .hero-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn,
+  .reg-poster-footer .btn {
+    width: 100%;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .carousel {
+    padding: 10px;
+    border-radius: 18px;
+  }
+
+  .carousel-slide {
+    height: 240px;
+  }
+
+  .carousel-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 1.05rem;
+  }
+
+  .reg-poster {
+    padding: 18px 14px;
+    border-radius: 20px;
+  }
+
+  .reg-poster-logo {
+    width: 64px;
+    height: 64px;
+  }
+
+  .reg-poster-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+  }
+
+  body[dir="rtl"] .reg-poster-meta {
+    align-items: flex-end;
+  }
+
+  .map-frame {
+    height: 260px;
+  }
+}
