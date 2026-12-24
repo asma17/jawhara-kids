@@ -1,4 +1,4 @@
 kind: wasmer.io/App.v0
-name: jawharakids-site
+name: jawharakids
 owner: asma17
 package: .

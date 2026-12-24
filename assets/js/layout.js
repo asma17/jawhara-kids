@@ -81,7 +81,10 @@ window.renderLayout = function () {
               </ul>
             </div>
           </div>
-          <div class="footer-bottom" data-i18n="footerRights">© 2026 Jawhara Kids — Tous droits réservés.</div>
+          <div class="footer-bottom">
+            <span data-i18n="footerRights">© 2026 Jawhara Kids — Tous droits réservés.</span><br>
+            <span data-i18n="footerCredit">Site créé par asmaablele@gmail.com</span>
+          </div>
         </div>
       </footer>
     `;

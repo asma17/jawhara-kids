@@ -5,7 +5,7 @@
  */
 window.JAWHARA_MEDIA = {
   logo: 'assets/img/logo.png',
-  equipe: 'assets/img/equipe.jpg',
+  equipe: 'assets/img/all_equipe.jpg',
   hero: 'assets/img/equipe.jpg',
   inscription: 'assets/img/inscription-2026-2027.jpg',
 
@@ -30,7 +30,12 @@ window.JAWHARA_MEDIA = {
     'assets/img/galerie-17.jpg',
     'assets/img/galerie-18.jpg',
     'assets/img/galerie-19.jpg',
-    'assets/img/galerie-20.jpg'
+    'assets/img/galerie-20.jpg',
+    'assets/img/galerie-21.jpg',
+    'assets/img/galerie-22.jpg',
+    'assets/img/galerie-23.jpg',
+    'assets/img/galerie-24.jpg',
+    'assets/img/galerie-25.jpg',
   ],
 
   // Section Suivi médical (hors menu, sous la Galerie)
@@ -50,7 +55,11 @@ window.JAWHARA_MEDIA = {
     'assets/img/fete-04.jpg',
     'assets/img/fete-05.jpg',
     'assets/img/fete-06.jpg',
-    'assets/img/fete-07.jpg'
+    'assets/img/fete-07.jpg',
+    'assets/img/fete-08.jpg',
+    'assets/img/fete-09.jpg',
+    'assets/img/fete-10.jpg',
+
   ],
 
   // Carrousel Activités de Juin (1er au 30 juin)

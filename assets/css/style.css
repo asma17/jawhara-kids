@@ -506,7 +506,7 @@ main {
 .carousel-slide img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+ /* object-fit: cover; */
   object-position: center 20%;
   border-radius: 0;
   display: block;
@@ -1180,3 +1180,4 @@ body {
     height: 260px;
   }
 }
+

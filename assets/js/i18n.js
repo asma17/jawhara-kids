@@ -91,11 +91,12 @@ window.JAWHARA_I18N = {
     footerDesc: 'Garderie scolaire à Menzel Bourguiba accueillant les enfants de 6 à 12 ans dans un cadre sûr et bienveillant.',
     footerNavTitle: 'Navigation',
     footerContactTitle: 'Contact',
-    footerRights: '© 2026 Jawhara Kids — Tous droits réservés.'
+    footerRights: '© 2026 Jawhara Kids — Tous droits réservés.',
+    footerCredit: 'Site crée par asmaablel@gmail.com'
   },
   ar: {
     brandName: 'الجوهرة كيدز',
-    brandTagline: 'محضنة مدرسية • منزل بورقيبة',
+    brandTagline: 'المحضنة المدرسية • منزل بورقيبة',
     navHome: 'الرئيسية',
     navAbout: 'من نحن',
     navActivities: 'الأنشطة',
@@ -186,6 +187,7 @@ window.JAWHARA_I18N = {
     footerDesc: 'محضنة مدرسية بمنزل بورقيبة تستقبل الأطفال من 6 إلى 12 سنة في بيئة آمنة ومريحة.',
     footerNavTitle: 'التصفح',
     footerContactTitle: 'التواصل',
-    footerRights: '© 2026 الجوهرة كيدز — جميع الحقوق محفوظة.'
+    footerRights: '© 2026 الجوهرة كيدز — جميع الحقوق محفوظة.',
+    footerCredit: 'تم إنشاء الموقع بواسطة asmaablel@gmail.com'
   }
 };
